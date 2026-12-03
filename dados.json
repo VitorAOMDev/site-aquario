@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "nome": "Betta",
+    "nomeCientifico": "Betta splendens",
+    "categoria": "Labirinto",
+    "tamanhoCm": 7,
+    "aquarioMinimoL": 20,
+    "iniciante": true,
+    "emGrupo": false,
+    "agua": {
+      "temperaturaMin": 24,
+      "temperaturaMax": 28,
+      "phMin": 6.5,
+      "phMax": 7.5
+    },
+    "caracteristicas": [
+      "territorial",
+      "respira ar da superfície",
+      "macho deve viver sozinho"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Neon",
+    "nomeCientifico": "Paracheirodon innesi",
+    "categoria": "Caracídeos",
+    "tamanhoCm": 4,
+    "aquarioMinimoL": 40,
+    "iniciante": true,
+    "emGrupo": true,
+    "agua": {
+      "temperaturaMin": 22,
+      "temperaturaMax": 26,
+      "phMin": 6.0,
+      "phMax": 7.0
+    },
+    "caracteristicas": [
+      "pacífico",
+      "vive em cardume",
+      "gosta de plantas"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Guppy",
+    "nomeCientifico": "Poecilia reticulata",
+    "categoria": "Poecilídeos",
+    "tamanhoCm": 6,
+    "aquarioMinimoL": 20,
+    "iniciante": true,
+    "emGrupo": true,
+    "agua": {
+      "temperaturaMin": 22,
+      "temperaturaMax": 28,
+      "phMin": 6.8,
+      "phMax": 7.8
+    },
+    "caracteristicas": [
+      "resistente",
+      "reproduz com facilidade",
+      "cauda colorida"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Molinésia",
+    "nomeCientifico": "Poecilia sphenops",
+    "categoria": "Poecilídeos",
+    "tamanhoCm": 8,
+    "aquarioMinimoL": 60,
+    "iniciante": true,
+    "emGrupo": true,
+    "agua": {
+      "temperaturaMin": 24,
+      "temperaturaMax": 28,
+      "phMin": 7.0,
+      "phMax": 8.0
+    },
+    "caracteristicas": [
+      "pacífica",
+      "aceita água um pouco mais dura",
+      "reproduz com facilidade"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Platy",
+    "nomeCientifico": "Xiphophorus maculatus",
+    "categoria": "Poecilídeos",
+    "tamanhoCm": 6,
+    "aquarioMinimoL": 40,
+    "iniciante": true,
+    "emGrupo": true,
+    "agua": {
+      "temperaturaMin": 20,
+      "temperaturaMax": 26,
+      "phMin": 7.0,
+      "phMax": 8.0
+    },
+    "caracteristicas": [
+      "pacífico",
+      "resistente",
+      "reproduz com facilidade"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Paulistinha",
+    "nomeCientifico": "Danio rerio",
+    "categoria": "Ciprinídeos",
+    "tamanhoCm": 5,
+    "aquarioMinimoL": 40,
+    "iniciante": true,
+    "emGrupo": true,
+    "agua": {
+      "temperaturaMin": 20,
+      "temperaturaMax": 26,
+      "phMin": 6.5,
+      "phMax": 7.5
+    },
+    "caracteristicas": [
+      "muito ativo",
+      "nada em grupo",
+      "gosta de espaço livre"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Barbus-sumatra",
+    "nomeCientifico": "Puntigrus tetrazona",
+    "categoria": "Ciprinídeos",
+    "tamanhoCm": 7,
+    "aquarioMinimoL": 80,
+    "iniciante": false,
+    "emGrupo": true,
+    "agua": {
+      "temperaturaMin": 22,
+      "temperaturaMax": 26,
+      "phMin": 6.0,
+      "phMax": 7.5
+    },
+    "caracteristicas": [
+      "ativo",
+      "pode morder nadadeiras de outros peixes",
+      "manter em grupo de 6 ou mais"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Coridora",
+    "nomeCientifico": "Corydoras paleatus",
+    "categoria": "De fundo",
+    "tamanhoCm": 7,
+    "aquarioMinimoL": 60,
+    "iniciante": true,
+    "emGrupo": true,
+    "agua": {
+      "temperaturaMin": 20,
+      "temperaturaMax": 26,
+      "phMin": 6.0,
+      "phMax": 7.5
+    },
+    "caracteristicas": [
+      "vive no fundo",
+      "limpa sobras de comida",
+      "precisa de fundo macio"
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Acará-bandeira",
+    "nomeCientifico": "Pterophyllum scalare",
+    "categoria": "Ciclídeos",
+    "tamanhoCm": 15,
+    "aquarioMinimoL": 200,
+    "iniciante": false,
+    "emGrupo": true,
+    "agua": {
+      "temperaturaMin": 24,
+      "temperaturaMax": 28,
+      "phMin": 6.0,
+      "phMax": 7.5
+    },
+    "caracteristicas": [
+      "corpo alto e achatado",
+      "precisa de aquário alto",
+      "pode comer peixes muito pequenos"
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Disco",
+    "nomeCientifico": "Symphysodon aequifasciatus",
+    "categoria": "Ciclídeos",
+    "tamanhoCm": 15,
+    "aquarioMinimoL": 250,
+    "iniciante": false,
+    "emGrupo": true,
+    "agua": {
+      "temperaturaMin": 28,
+      "temperaturaMax": 30,
+      "phMin": 6.0,
+      "phMax": 7.0
+    },
+    "caracteristicas": [
+      "exige água muito limpa",
+      "sensível a mudanças",
+      "precisa de trocas de água frequentes"
+    ]
+  },
+  {
+    "id": 11,
+    "nome": "Oscar",
+    "nomeCientifico": "Astronotus ocellatus",
+    "categoria": "Ciclídeos",
+    "tamanhoCm": 30,
+    "aquarioMinimoL": 300,
+    "iniciante": false,
+    "emGrupo": false,
+    "agua": {
+      "temperaturaMin": 22,
+      "temperaturaMax": 28,
+      "phMin": 6.0,
+      "phMax": 7.5
+    },
+    "caracteristicas": [
+      "muito grande",
+      "come peixes menores",
+      "inteligente"
+    ]
+  },
+  {
+    "id": 12,
+    "nome": "Kinguio",
+    "nomeCientifico": "Carassius auratus",
+    "categoria": "Ciprinídeos",
+    "tamanhoCm": 15,
+    "aquarioMinimoL": 100,
+    "iniciante": true,
+    "emGrupo": true,
+    "agua": {
+      "temperaturaMin": 18,
+      "temperaturaMax": 24,
+      "phMin": 7.0,
+      "phMax": 8.0
+    },
+    "caracteristicas": [
+      "produz muitos resíduos",
+      "cresce bastante",
+      "aceita água mais fria"
+    ]
+  }
+]
