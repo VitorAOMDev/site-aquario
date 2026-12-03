@@ -226,3 +226,89 @@ address {
 aside a {
   color: #0b3a4a;
 }
+
+[hidden] {
+  display: none;
+}
+
+.campos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.campos div {
+  flex: 1 1 200px;
+}
+
+input[type="search"] {
+  width: 100%;
+  padding: 8px;
+  font-size: 1rem;
+  border: 2px solid #7aa7ad;
+}
+
+#limpar {
+  display: block;
+  margin-top: 15px;
+}
+
+#lista {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.cartao {
+  flex: 1 1 260px;
+  background-color: white;
+  border-left: 6px solid #0e7c86;
+  padding: 15px 20px;
+}
+
+.cartao[data-iniciante="false"] {
+  border-left-color: #f2a541;
+}
+
+.cartao h3 {
+  margin: 0;
+  color: #0e7c86;
+}
+
+.cartao p {
+  margin: 5px 0;
+}
+
+.cientifico {
+  font-style: italic;
+}
+
+.fav {
+  margin-top: 10px;
+  padding: 8px 14px;
+  color: #0b3a4a;
+  background-color: #cfe9ea;
+  border: 2px solid #0b3a4a;
+}
+
+.fav:hover {
+  background-color: #b5dcde;
+}
+
+.fav[aria-pressed="true"] {
+  background-color: #f2a541;
+}
+
+#resumo {
+  font-weight: bold;
+  color: #0b3a4a;
+}
+
+#erro {
+  padding: 12px;
+  color: #7a1010;
+  background-color: #fde8e8;
+  border: 2px solid #7a1010;
+}
