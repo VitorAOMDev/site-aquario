@@ -1,3 +1,15 @@
+const lista = document.querySelector('#lista')
+const formulario = document.querySelector('#filtros')
+const campoBusca = document.querySelector('#busca')
+const campoCategoria = document.querySelector('#categoria')
+const campoOrdem = document.querySelector('#ordem')
+const campoIniciantes = document.querySelector('#iniciantes')
+const botaoLimpar = document.querySelector('#limpar')
+const contador = document.querySelector('#contador')
+const resumo = document.querySelector('#resumo')
+const vazio = document.querySelector('#vazio')
+const erro = document.querySelector('#erro')
+const modelo = document.querySelector('#tpl-peixe')
 
 
 
