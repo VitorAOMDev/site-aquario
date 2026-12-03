@@ -1,25 +1,10 @@
-// catalogo.js
-// Carrega o dados.json e mostra os peixes na tela, com busca, filtro,
-// ordenação, resumo e favoritos.
 
-const lista = document.querySelector('#lista')
-const formulario = document.querySelector('#filtros')
-const campoBusca = document.querySelector('#busca')
-const campoCategoria = document.querySelector('#categoria')
-const campoOrdem = document.querySelector('#ordem')
-const campoIniciantes = document.querySelector('#iniciantes')
-const botaoLimpar = document.querySelector('#limpar')
-const contador = document.querySelector('#contador')
-const resumo = document.querySelector('#resumo')
-const vazio = document.querySelector('#vazio')
-const erro = document.querySelector('#erro')
-const modelo = document.querySelector('#tpl-peixe')
+
 
 let peixes = []
 let favoritos = lerFavoritos()
 
-// Lê os favoritos salvos (texto JSON -> array). Se não existir ou estiver
-// quebrado, começa com uma lista vazia.
+
 function lerFavoritos() {
   try {
     return JSON.parse(localStorage.getItem('favoritos') ?? '[]')
@@ -28,7 +13,7 @@ function lerFavoritos() {
   }
 }
 
-// Tira acentos e deixa tudo minúsculo, para "acara" achar "Acará"
+
 function simplificar(texto) {
   return texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 }
@@ -47,7 +32,7 @@ async function carregar() {
   }
 }
 
-// Cria as opções do select a partir dos dados (sem repetir categoria)
+
 function preencherCategorias() {
   const categorias = [...new Set(peixes.map((p) => p.categoria))].sort()
   for (const categoria of categorias) {
@@ -113,7 +98,7 @@ function mostrar() {
   vazio.hidden = true
   contador.textContent = `${visiveis.length} espécie(s) encontrada(s) · ${favoritos.length} favorita(s)`
 
-  // Resumo com reduce: muda junto com o filtro
+ 
   const somaVolumes = visiveis.reduce((soma, p) => soma + p.aquarioMinimoL, 0)
   const mediaVolume = Math.round(somaVolumes / visiveis.length)
   const maior = visiveis.reduce((atual, p) => (p.tamanhoCm > atual.tamanhoCm ? p : atual))
@@ -121,7 +106,7 @@ function mostrar() {
     `Aquário mínimo médio: ${mediaVolume} L · Maior espécie: ${maior.nome} (${maior.tamanhoCm} cm)`
 }
 
-// Um único ouvinte para todos os botões de favorito
+
 lista.addEventListener('click', (evento) => {
   const botao = evento.target.closest('.fav')
   if (!botao) return
@@ -131,7 +116,7 @@ lista.addEventListener('click', (evento) => {
   } else {
     favoritos.push(id)
   }
-  localStorage.setItem('favoritos', JSON.stringify(favoritos)) // array -> texto
+  localStorage.setItem('favoritos', JSON.stringify(favoritos)) 
   mostrar()
 })
 
